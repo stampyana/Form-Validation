@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="Event_booking.css">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@100..900&family=Noto+Serif+Thai:wght@100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <h1>Form Event Booking</h1>
+        <form>
+            <div class="info-group">
+                <label for="first-name" >ชื่อ</label>
+                <input type="text" id="first-name" name="firstname" pattern=".{2,}" title="กรุณากรอกชื่ออย่างน้อย 2 คำ" required>
+                <label for="last-name">นามสกุล</label>
+                <input type="text" id="last-name" name="lastname" pattern=".{2,}" title="กรุณากรอกนามสกุลอย่างน้อย 2 คำ" required>
+            </div>
+
+            <div class="info-group">
+                <label for="phone-number">เบอร์โทรศัพท์</label>
+                <input type="text" id="phone-number" name="phonenumber" pattern="0[0-9]{9}" title="กรุณากรอกเบอร์โทร 10 หลัก" required>
+            </div>
+
+            <div class="ticket-row">
+                <label for="ticket-type">เลือกประเภทของตั๋ว</label>
+                <select id="tickettype">
+                    <option value="" selected disabled>เลือกประเภทของตั๋ว</option>
+                    <option value="normal">Normal</option>
+                    <option value="vip">Vip</option>
+                    <option value="premium">Premium</option>
+                </select>
+
+                <label for="ticket-amount">จำนวนตั๋ว:</label>
+                <input type="number" id="ticket-amount" value="1" min="1" max="5">
+            </div>
+
+        <button type="submit">ยืนยัน</button>
+
+        <p id="message" style="color: red;"></p>
+        </form>
+    </div>
+
+    <script src="Event_booking.js"></script>
+
+</body>
+</html>

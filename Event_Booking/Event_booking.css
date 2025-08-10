@@ -1,0 +1,108 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #e1f2f7);
+    margin: 0;
+    padding: 0;
+}
+
+
+.container {
+    background: white;
+    max-width: 500px;
+    margin: 50px auto;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+
+.container h1 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 25px;
+}
+
+
+
+label {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+    color: #555;
+}
+
+
+.ticket-row {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-top: 10px;
+}
+
+.ticket-row label {
+    display: inline-block;
+    margin-top: 0;
+    white-space: nowrap;
+}
+
+input[type="text"],
+input[type="number"],
+select {
+    width: 96%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+#tickettype {
+    width: 180px;
+}
+
+input:focus,
+select:focus {
+  border-color: #9aacc7;
+  box-shadow: 0 0 5px rgba(25, 59, 105, 0.5);
+  outline: none;
+  background-color: #e6f0ff;
+}
+
+input::selection,
+select::selection {
+  background-color: #66a6ff; 
+  color: white; 
+}
+
+
+
+
+button {
+    display: block;
+    width: 100%;
+    background: #66a6ff;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    margin-top: 20px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #3a6bb9;
+}
+
+
+#message {
+    margin-top: 15px;
+    text-align: center;
+    font-size: 14px;
+}
+
+body, input, select,option {
+  font-family: "Noto Sans Thai", sans-serif;
+}

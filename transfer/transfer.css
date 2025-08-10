@@ -1,0 +1,115 @@
+
+body {
+  font-family: "Sarabun", sans-serif;
+  background-color: #bff1d8;
+  color: #333;
+  padding: 20px;
+  margin: 0;
+}
+
+.container {
+  max-width: 700px;
+  margin: 0 auto;
+  background-color: #fff;
+  padding: 30px 40px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  border-radius: 8px;
+}
+
+h1 {
+  text-align: center;
+}
+
+form label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+}
+
+form input[type="text"],
+form input[type="date"],
+form input[type="tel"],
+form select,
+form textarea {
+  width: 100%;
+  padding: 8px 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 1rem;
+  box-sizing: border-box;
+  margin-bottom: 18px;
+  transition: border-color 0.3s ease;
+}
+
+form input[type="text"]:focus,
+form input[type="date"]:focus,
+form input[type="tel"]:focus,
+form select:focus,
+form textarea:focus {
+  border-color: #4caf50;
+  outline: none;
+}
+
+
+textarea {
+  resize: vertical;
+  min-height: 80px;
+}
+
+
+.course-system-phone {
+  background-color: #d9f0d9; 
+  padding: 20px 25px;
+  border-radius: 6px;
+  margin-bottom: 25px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+
+.course-system-phone > div {
+  display: flex;
+  flex-direction: column;
+}
+
+
+.course-system-phone label {
+  color: #2e7d32;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+
+.course-system-phone input[type="tel"],
+.course-system-phone select {
+  width: 100%;
+  padding: 8px 10px;
+  border: 1px solid #a5d6a7;
+  border-radius: 4px;
+  font-size: 1rem;
+  box-sizing: border-box;
+}
+
+button[type="submit"] {
+  display: block;
+  margin: 0 auto;
+  background-color: #4caf50;
+  color: white;
+  font-weight: 600;
+  padding: 12px 18px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 1.1rem;
+  transition: background-color 0.3s ease;
+}
+
+
+button[type="submit"]:hover {
+  background-color: #1f4d20;
+}
+
+body, input, select,textarea,option {
+  font-family: "Noto Sans Thai", sans-serif;
+}

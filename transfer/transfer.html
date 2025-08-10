@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>คำร้องขอโอนย้ายสาขาวิชา มจท.16</title>
+    <link rel="stylesheet" href="transfer.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@100..900&family=Noto+Serif+Thai:wght@100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="container">
+    <h1>คำร้องขอโอนย้ายสาขาวิชาต่างคณะ</h1>
+    <form id="transferForm" novalidate>
+      <label for="date">วันที่</label>
+      <input type="date" id="date" name="date" required />
+
+      <label for="deanFaculty">เรียน คณบดีคณะ (คณะใหม่)</label>
+      <input type="text" id="deanFaculty" name="deanFaculty" placeholder="คณะใหม่" required />
+
+      <label>คำนำหน้าชื่อ</label>
+      <select id="title" name="title" required>
+        <option value="">เลือกคำนำหน้าชื่อ</option>
+        <option value="นาย">นาย</option>
+        <option value="นาง">นาง</option>
+        <option value="นางสาว">นางสาว</option>
+      </select>
+
+      <label for="fullname">ชื่อ-นามสกุล</label>
+      <input type="text" id="fullname" name="fullname" placeholder="ชื่อ-นามสกุล" required />
+
+      <label for="studentID">รหัสนักศึกษา</label>
+      <input type="text" id="studentID" name="studentID" placeholder="รหัสนักศึกษา" required pattern="\d{9}" />
+
+      <label for="phone">โทรศัพท์มือถือ</label>
+      <input type="tel" id="phone" name="phone" placeholder="08xxxxxxxx" required pattern="(08|09|06)\d{8}" />
+
+      <label>หลักสูตร</label>
+      <select id="program" name="program" required>
+        <option value="">เลือกหลักสูตร</option>
+        <option value="4-5 ปี">4 - 5 ปี</option>
+        <option value="4 ปีเทียบเข้าเรียน">4 ปีเทียบเข้าเรียน (2ปี)</option>
+      </select>
+
+      <label>ภาคเรียน</label>
+      <select id="semester" name="semester" required>
+        <option value="">เลือกภาคเรียน</option>
+        <option value="ภาคปกติ">ภาคปกติ</option>
+        <option value="ภาคสมทบ">ภาคสมทบ</option>
+      </select>
+
+      <label for="currentMajor">สาขาวิชาเดิม</label>
+      <input type="text" id="currentMajor" name="currentMajor" required />
+
+      <label for="currentFaculty">คณะเดิม</label>
+      <input type="text" id="currentFaculty" name="currentFaculty" required />
+
+      <label for="transferMajor">ต้องการโอนย้ายไปสาขาวิชา</label>
+      <input type="text" id="transferMajor" name="transferMajor" required />
+
+      <label for="reason">เหตุผลในการขอโอนย้าย</label>
+      <textarea id="reason" name="reason" rows="4" required></textarea>
+
+      <button type="submit">ส่งคำร้อง</button>
+    </form>
+  </div>
+  <script src="transfer.js"></script>
+</body>
+</html>

@@ -1,0 +1,135 @@
+body {
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    background: linear-gradient(to right, #a8edea, #fed6e3);
+    margin: 0;
+    padding: 0;
+}
+
+
+.container {
+    max-width: 420px;
+    margin: 50px auto;
+    background: white;
+    padding: 25px 30px;
+    border-radius: 15px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+}
+
+h2 {
+    text-align: center;
+    color: #444;
+    margin-bottom: 20px;
+}
+
+
+label {
+    display: block;
+    margin-top: 12px;
+    font-weight: bold;
+    color: #333;
+}
+
+input[type="number"], textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 6px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 14px;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+input[type="number"]:focus, textarea:focus {
+    border-color: #ff7eb3;
+    box-shadow: 0 0 6px rgba(255, 126, 179, 0.4);
+    outline: none;
+}
+
+
+input[type="checkbox"], input[type="radio"] {
+    transform: scale(1.2);
+    margin-right: 5px;
+}
+
+
+button {
+    width: 100%;
+    background: linear-gradient(to right, #ff758c, #ff7eb3);
+    color: white;
+    padding: 12px;
+    margin-top: 20px;
+    font-size: 16px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.3s;
+}
+
+button:hover {
+    background: #862f3e;
+}
+
+
+.error {
+    color: #ff4d6d;
+    font-size: 0.9em;
+    margin-top: 3px;
+}
+
+
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 999;
+    padding-top: 120px;
+    left: 0; top: 0;
+    width: 100%; height: 100%;
+    background-color: rgba(0,0,0,0.5);
+    animation: fadeIn 0.3s;
+}
+
+.modal-content {
+    background: white;
+    margin: auto;
+    padding: 25px;
+    width: 320px;
+    border-radius: 12px;
+    text-align: center;
+    animation: slideIn 0.3s ease-out;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
+
+.closeBtn {
+    float: right;
+    cursor: pointer;
+    font-size: 20px;
+    font-weight: bold;
+    color: #888;
+}
+
+.closeBtn:hover {
+    color: #ff4d6d;
+}
+
+/* Animation */
+@keyframes fadeIn {
+    from {opacity: 0;}
+    to {opacity: 1;}
+}
+
+@keyframes slideIn {
+    from {transform: translateY(-20px); opacity: 0;}
+    to {transform: translateY(0); opacity: 1;}
+}
+
+/* Responsive */
+@media (max-width: 500px) {
+    .container {
+        margin: 20px;
+        padding: 20px;
+    }
+}
+
+body, input, select,textarea {
+  font-family: "Noto Sans Thai", sans-serif;
+}
